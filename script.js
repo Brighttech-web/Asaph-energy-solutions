@@ -79,6 +79,11 @@ document.addEventListener("DOMContentLoaded", function () {
             const phone = document.getElementById("quote-phone").value.trim();
             const email = document.getElementById("quote-email").value.trim();
             const location = document.getElementById("quote-location").value.trim();
+
+            // NEW: Building information
+            const buildingType = document.getElementById("building-type").value;
+            const apartmentFloor = document.getElementById("apartment-floor").value;
+
             const property = document.getElementById("property-type").value;
             const service = document.getElementById("service-type").value;
             const powerNeeds = document.getElementById("power-needs").value.trim();
@@ -90,6 +95,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 "Phone: " + phone + "\n" +
                 "Email: " + (email || "Not provided") + "\n" +
                 "Location: " + location + "\n" +
+                "Building Type: " + buildingType + "\n" +
+                "Apartment: " + apartmentFloor + "\n" +
                 "Property Type: " + property + "\n" +
                 "Service Required: " + service + "\n" +
                 "Power Needs: " + powerNeeds;
